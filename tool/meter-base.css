@@ -60,6 +60,20 @@ h2{font-family:"Iowan Old Style",Palatino,Georgia,serif;font-size:clamp(24px,3.4
   .navtop .navlinks a:hover{background:rgba(255,255,255,.05)}
 }
 
+/* Site-family menu (family-menu.css, a shared copy): this
+   site's tokens, so the shared file needs no change. Menu sits beside the wordmark. */
+.navtop .wrap{--sf-gutter:24px}
+.navtop .brand + .sf{margin-left:-26px}
+.navtop .sf{--text-primary:var(--ink);--text-secondary:#c9cde0;--text-dim:var(--mut);--sf-dim:var(--mut);--bg-near-void:var(--bg2);
+  --font-display:'Space Grotesk',system-ui,sans-serif;--font-body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --transition-fast:150ms ease}
+.navtop .sf a{border-bottom:0}
+.navtop .sf .sf-panel{left:var(--sf-gutter);border-color:var(--line);background:var(--bg2)}
+.navtop .sf .sf-link:hover,.navtop .sf .sf-link:focus-visible{background:var(--panel)}
+.navtop .sf .sf-label,.navtop .sf .sf-link[aria-current]{color:var(--ink)}
+.navtop .sf .sf-link[aria-current]{border-left-color:#7fb6f0}
+.navtop .sf .sf-close{color:var(--mut)}
+
 /* hover tooltip + chart-legend container (tool + how-to-read; harmless on faq) */
 .tip{position:fixed;pointer-events:none;background:#020308;border:1px solid var(--line);border-radius:8px;
   padding:7px 10px;font-size:12px;color:var(--ink);opacity:0;transition:opacity .12s;z-index:50;max-width:220px}
